@@ -4,7 +4,7 @@
 
 WEBPMESIM-library(Website Physics Math Engineering Simulator Library) A browser-native repository dashboard built in the **webpmesim** retro-futuristic CAD/CRT aesthetic (inspired by retro crt tactical command consoles, vintage vector monitors, and engineering blueprints). It indexes, categorizes, stores, inspects, and launches standalone HTML physics & engineering simulations locally without external backend dependencies. This library will be updated as i make more pre-baked mechanical systems, which will help me understand core concepts by visualizing.
 
-Live deployment: **[https://spocku.github.io/webpmesim-library/](https://spocku.github.io/webpmesim-library/)**
+Live deployment: **[https://spyryo.github.io/webpmesim-library/](https://spyryo.github.io/webpmesim-library/)**
 
 ---
 
@@ -41,13 +41,13 @@ The repository includes mechanical systems with high-fidelity physics & engineer
 
 ### 1. View Online
 Visit the live GitHub Pages instance:
-[https://spocku.github.io/webpmesim-library/](https://spocku.github.io/webpmesim-library/)
+[https://spyryo.github.io/webpmesim-library/](https://spyryo.github.io/webpmesim-library/)
 
 ### 2. Run Locally
 Clone the repository and open `index.html` (or `webpmesim-library.html`) directly in any modern browser:
 
 ```bash
-git clone https://github.com/spocku/webpmesim-library.git
+git clone https://github.com/spyryo/webpmesim-library.git
 cd webpmesim-library
 # Open in your preferred browser:
 # Windows
